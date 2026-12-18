@@ -1,0 +1,41 @@
+# OMID-3x-ui for a personal server (or Docker Desktop on Windows/macOS).
+# Usage:  docker compose -f docker-compose.personal.yml up -d --build
+# The panel, subscription server and routed inbounds share the single public port 2053.
+services:
+  omid-3xui:
+    build:
+      context: .
+      dockerfile: ./Dockerfile
+    image: omid-3x-ui:local
+    container_name: omid-3xui
+    # Fail2ban bans offending IPs with iptables; drop these if XUI_ENABLE_FAIL2BAN is false.
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    ports:
+      - "2053:2053"
+      # Extra public HTTP ports: list them here AND in OMID_PUBLIC_PORTS.
+      # - "8443:8443"
+      # Direct inbound ports (bypassing Nginx) must be published the same way,
+      # e.g. "443:443" for a TLS inbound listening on 443 inside the container.
+    volumes:
+      - ./db/:/etc/x-ui/
+      - ./cert/:/root/cert/
+      - ./acme/:/root/.acme.sh/
+    environment:
+      # Primary public port Nginx listens on; keep it equal to the published port above.
+      PORT: "2053"
+      # Comma-separated extra ports Nginx should listen on (2053 is always added).
+      OMID_PUBLIC_PORTS: "2053"
+      # Optional custom inbound paths: "/my-secret=8081,/video=8082" (ports 8081-8090).
+      # OMID_ROUTES: ""
+      XUI_ENABLE_FAIL2BAN: "true"
+      XRAY_VMESS_AEAD_FORCED: "false"
+      # --- Public URL used in subscription links ---
+      # Behind a TLS reverse proxy (Caddy, Nginx, Cloudflare Tunnel) with a domain,
+      # leave XUI_PUBLIC_URL unset: links become https://<subDomain or host>.
+      # For direct HTTP access on this port (e.g. http://203.0.113.5:2053), set:
+      # XUI_PUBLIC_URL: "http://203.0.113.5:2053"
+      # or for a domain with TLS in front:
+      # XUI_PUBLIC_URL: "https://panel.example.com"
+    restart: unless-stopped
