@@ -341,6 +341,7 @@
         "nodeOutdated": "Katılan bir düğüm, girişleri taşımak için çok eski. Önce panelini güncelleyin.",
         "invalid": "Geçersiz istek veya desteklenmeyen giriş.",
         "conflict": "Giriş veya bağımlılıkları hedefle çakışıyor.",
+        "hostBound": "Giriş, çalıştığı sunucuya ait bir şey kullanıyor; örneğin yerel bir dosya, soket veya adres ya da bir ortam değişkeni. Bu ayarı kaldırın, girişi taşıyın ve hedefte yeniden ayarlayın.",
         "changed": "Giriş değişti ya da taşınıyor."
       },
       "totalDownUp": "Toplam Gönderilen/Alınan",
@@ -1324,6 +1325,7 @@
       "apiTokenPlaceholder": "Uzak panelin Ayarlar sayfasındaki token",
       "apiTokenHint": "Uzak panel API token'ını Kimlik Doğrulama → API Token altında gösterir.",
       "apiTokenKeepHint": "Yeni bir token girmezseniz mevcut token korunur.",
+      "apiTokenOtherServer": "Kayıtlı token, girildiği sunucuya aittir. Bu sunucunun tokenini girin veya orada yeni bir tane oluşturun.",
       "apiTokenReplace": "API token’ını değiştir",
       "allowPrivateAddress": "Özel Adrese İzin Ver",
       "allowPrivateAddressHint": "Yalnızca özel ağ veya VPN üzerindeki düğümler için etkinleştirin.",

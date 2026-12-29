@@ -341,6 +341,7 @@
         "nodeOutdated": "A participating node is too old to move inbounds. Update its panel first.",
         "invalid": "Invalid move request or unsupported inbound.",
         "conflict": "The inbound or its dependencies conflict with the destination.",
+        "hostBound": "The inbound uses something of the server it runs on, such as a local file, socket or address, or an environment variable. Remove that setting, move the inbound, and set it again at the destination.",
         "changed": "The inbound changed or already has a move in progress."
       },
       "totalDownUp": "Total Sent/Received",
@@ -1454,6 +1455,7 @@
       "apiTokenPlaceholder": "Token from the remote panel's Settings page",
       "apiTokenHint": "The remote panel exposes its API token under Authentication → API Token.",
       "apiTokenKeepHint": "The current token will be kept unless you enter a replacement.",
+      "apiTokenOtherServer": "The stored token belongs to the server it was entered for. Enter the token of this one, or create a new one there.",
       "apiTokenReplace": "Replace API Token",
       "allowPrivateAddress": "Allow private address",
       "allowPrivateAddressHint": "Enable only for nodes on a private network or VPN.",

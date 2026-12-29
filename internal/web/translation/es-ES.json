@@ -341,6 +341,7 @@
         "nodeOutdated": "Un nodo participante es demasiado antiguo para trasladar entradas. Actualiza primero su panel.",
         "invalid": "Solicitud inválida o entrada incompatible.",
         "conflict": "La entrada o sus dependencias entran en conflicto con el destino.",
+        "hostBound": "La entrada usa algo propio del servidor en el que se ejecuta, como un archivo, un socket o una dirección local, o una variable de entorno. Quita ese ajuste, traslada la entrada y vuelve a configurarlo en el destino.",
         "changed": "La entrada cambió o ya se está trasladando."
       },
       "totalDownUp": "Subidas/Descargas Totales",
@@ -1324,6 +1325,7 @@
       "apiTokenPlaceholder": "Token desde la página de Configuración del panel remoto",
       "apiTokenHint": "El panel remoto expone su token de API en Configuraciones de Seguridad → Token de API.",
       "apiTokenKeepHint": "Se conservará el token actual si no introduces uno nuevo.",
+      "apiTokenOtherServer": "El token guardado pertenece al servidor para el que se introdujo. Introduce el token de este servidor o crea uno nuevo en él.",
       "apiTokenReplace": "Reemplazar token de API",
       "allowPrivateAddress": "Permitir dirección privada",
       "allowPrivateAddressHint": "Habilitar solo para nodos en una red privada o VPN.",

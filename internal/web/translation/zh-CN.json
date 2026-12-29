@@ -341,6 +341,7 @@
         "nodeOutdated": "某个参与节点版本过旧，不支持迁移入站。请先更新其面板。",
         "invalid": "迁移请求无效或入站不受支持。",
         "conflict": "入站或其依赖项与目标配置冲突。",
+        "hostBound": "该入站使用了其所在服务器自身的资源，例如本地文件、套接字、地址或环境变量。请先删除该设置，迁移入站后再在目标处重新设置。",
         "changed": "入站已变更，或正在迁移。"
       },
       "totalDownUp": "总上传 / 下载",
@@ -1324,6 +1325,7 @@
       "apiTokenPlaceholder": "远程面板设置页中的令牌",
       "apiTokenHint": "远程面板在 安全设定 → API 令牌 中显示其 API 令牌。",
       "apiTokenKeepHint": "如果未输入新令牌，将保留当前令牌。",
+      "apiTokenOtherServer": "已保存的令牌属于输入时对应的服务器。请输入此服务器的令牌，或在该服务器上新建一个。",
       "apiTokenReplace": "替换 API 令牌",
       "allowPrivateAddress": "允许私有地址",
       "allowPrivateAddressHint": "仅对私有网络或 VPN 上的节点启用。",

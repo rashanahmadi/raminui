@@ -341,6 +341,7 @@
         "nodeOutdated": "某個參與節點版本過舊，不支援遷移入站。請先更新其面板。",
         "invalid": "遷移請求無效或不支援此入站。",
         "conflict": "入站或其相依項目與目標設定衝突。",
+        "hostBound": "該入站使用了其所在伺服器自身的資源，例如本機檔案、通訊端、位址或環境變數。請先刪除該設定，遷移入站後再於目標處重新設定。",
         "changed": "入站已變更，或正在遷移。"
       },
       "totalDownUp": "總上傳 / 下載",
@@ -1324,6 +1325,7 @@
       "apiTokenPlaceholder": "遠端面板設定頁中的權杖",
       "apiTokenHint": "遠端面板在 安全設定 → API 權杖 中顯示其 API 權杖。",
       "apiTokenKeepHint": "若未輸入新權杖，將保留目前的權杖。",
+      "apiTokenOtherServer": "已儲存的權杖屬於輸入時對應的伺服器。請輸入此伺服器的權杖，或在該伺服器上新建一個。",
       "apiTokenReplace": "替換 API 權杖",
       "allowPrivateAddress": "允許私有地址",
       "allowPrivateAddressHint": "僅對私有網路或 VPN 上的節點啟用。",
